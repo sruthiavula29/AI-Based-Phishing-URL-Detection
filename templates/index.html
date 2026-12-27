@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Phishing URL Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>🛡️ AI Phishing URL Detection</h1>
+
+        <p class="subtitle">
+            Protect yourself from suspicious websites.
+            Check a URL using our Machine Learning model.
+        </p>
+
+        <form action="/predict" method="POST">
+
+            <input
+                type="text"
+                name="url"
+                placeholder="Enter website URL (https://example.com)"
+                required
+            >
+
+            <button type="submit">Check URL</button>
+
+        </form>
+
+        <p class="note">
+            Note: This is an experimental prediction system.
+        </p>
+
+    </div>
+
+</body>
+</html>
