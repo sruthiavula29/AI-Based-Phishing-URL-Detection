@@ -1,13 +1,14 @@
 # 🔐 AI-Based Phishing URL Detection System
 
 ## About the Project
-This is a Machine Learning-based cybersecurity project that analyses website URLs and predicts whether they are potentially phishing or legitimate.
+The AI-Based Phishing URL Detection System is a machine learning cybersecurity project that analyses website URLs and predicts whether they are potentially phishing or legitimate.
 
 ## Objectives
 - Detect potentially suspicious URLs.
 - Apply Machine Learning in cybersecurity.
 - Extract URL-based features.
-- Develop a user-friendly web application.
+- Build a user-friendly web application.
+- Improve phishing detection using a Random Forest classifier.
 
 ## Technologies Used
 - Python
@@ -25,27 +26,62 @@ This is a Machine Learning-based cybersecurity project that analyses website URL
 ## Dataset
 - Dataset: PhiUSIIL Phishing URL Dataset
 - Total Records: 235,795
-- Selected Features: 17
+- Original Dataset Columns: 56
+- Selected URL Features: 17
 - Label 0: Phishing
 - Label 1: Legitimate
 
+## Model Performance
+
+Algorithm: Random Forest Classifier
+
+Test Dataset Accuracy: 99.58%
+
+Confusion Matrix:
+- Correct phishing predictions: 20,026
+- Correct legitimate predictions: 26,937
+- Incorrect phishing predictions: 163
+- Incorrect legitimate predictions: 33
+
+The accuracy is measured on a held-out portion of the dataset.
+
 ## How It Works
-1. Enter a website URL.
-2. Click the prediction button.
-3. The system extracts URL features.
-4. The Machine Learning model analyses the features.
-5. The prediction result is displayed.
+1. The user enters a website URL.
+2. The system extracts URL-based features.
+3. The features are passed to the trained ML model.
+4. The model predicts whether the URL is potentially phishing or legitimate.
+5. The result is displayed on the website.
+
+## Project Features
+- URL feature extraction
+- Machine learning classification
+- Flask API integration
+- User-friendly web interface
+- Phishing and legitimate probability display
+
+## Testing
+The improved model was tested using several URLs, including:
+- Google
+- Wikipedia
+- Southbank Mosaics
+- Uni-Mainz
+- A suspicious-looking login URL
 
 ## Project Limitations
-The model is experimental. It may incorrectly classify legitimate URLs. Its predictions should not be treated as a guarantee of website safety.
+- The model may incorrectly classify some URLs.
+- Dataset accuracy does not guarantee real-world performance.
+- URL-based analysis alone cannot establish whether a website is safe.
+- The system is experimental and should not be used as the only security check.
 
 ## Future Improvements
 - Improve feature extraction.
-- Enhance model performance.
-- Test with independent datasets.
+- Test using independent datasets.
+- Improve real-world detection performance.
 - Develop a browser extension.
+- Add website reputation checking.
 
 ## Project Information
 - Project Type: Personal Self Project
 - Domain: AI & ML / Cybersecurity
-- Algorithm: Random Forest
+- Algorithm: Random Forest Classifier
+- Model: Improved Random Forest Model
