@@ -80,6 +80,19 @@ The improved model was tested using several URLs, including:
 - Develop a browser extension.
 - Add website reputation checking.
 
+## Improved Machine Learning Model
+Algorithm: Random Forest Classifier
+Model File: url_phishing_model_v2.pkl
+Dataset: PhiUSIIL Phishing URL Dataset
+Selected Features: 17
+Test Accuracy: 99.58%
+
+## Confusion Matrix Results
+Correct predictions: 46,963
+Incorrect predictions: 196
+Total test samples: 47,159
+The improved model was tested with legitimate and suspicious-looking URLs.
+
 ## Project Information
 - Project Type: Personal Self Project
 - Domain: AI & ML / Cybersecurity
