@@ -98,3 +98,27 @@ The improved model was tested with legitimate and suspicious-looking URLs.
 - Domain: AI & ML / Cybersecurity
 - Algorithm: Random Forest Classifier
 - Model: Improved Random Forest Model
+
+## How to Run the Project Locally
+
+### Requirements
+- Python 3
+- pip
+
+### Installation
+
+1. Download or clone this repository.
+2. Open the project folder in VS Code.
+3. Install the required libraries:
+```bash
+pip install -r requirements.txt
+```
+4. Make sure `url_phishing_model_v2.pkl` is present in the same folder as `main.py`.
+
+## Run the Application
+```bash
+python main.py
+```
+5. Open your browser and visit:
+http://127.0.0.1:5000
+6. Enter a website URL and click Check URL.
